@@ -9,12 +9,9 @@ export default function Home() {
           Now launching in your city
         </div>
         <h1 className="text-6xl md:text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-br from-emerald-300 to-emerald-600 drop-shadow-sm">
-          TurfBook
+          BookYourTurf
         </h1>
-        <h2 className="text-3xl md:text-5xl font-black text-white mt-4 tracking-wide uppercase drop-shadow-lg animate-pulse">
-          Book Your Turf Right Now
-        </h2>
-        <p className="max-w-2xl text-xl md:text-2xl text-zinc-200 font-medium mt-4">
+        <p className="max-w-xl text-lg md:text-xl text-zinc-200 font-medium mt-6 leading-relaxed">
           The ultimate premium sports venue booking platform. Discover top-rated pitches, book instantly, and play!
         </p>
         <div className="flex flex-col sm:flex-row gap-6 mt-8 w-full sm:w-auto px-4">

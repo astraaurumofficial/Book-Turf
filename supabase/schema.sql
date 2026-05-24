@@ -5,6 +5,9 @@ CREATE TYPE user_role AS ENUM ('player', 'owner', 'admin');
 CREATE TABLE profiles (
   id UUID REFERENCES auth.users(id) ON DELETE CASCADE PRIMARY KEY,
   full_name TEXT,
+  phone_number TEXT,
+  dob DATE,
+  avatar_url TEXT,
   role user_role DEFAULT 'player',
   created_at TIMESTAMPTZ DEFAULT NOW()
 );

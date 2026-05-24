@@ -10,6 +10,7 @@ import { useState } from "react";
 import { Loader2 } from "lucide-react";
 
 const profileSchema = z.object({
+  full_name: z.string().min(2, "Name must be at least 2 characters"),
   phone_number: z.string().min(10, "Please enter a valid phone number"),
   dob: z.string().refine((date) => !isNaN(Date.parse(date)), "Invalid date format"),
   role: z.enum(["player", "owner"]),
@@ -53,6 +54,17 @@ export default function ProfileSetupPage() {
         <p className="text-zinc-300 text-center mb-8 font-medium">Almost there! We just need a few more details before you can start booking.</p>
         
         <form className="space-y-4" onSubmit={handleSubmit(onSubmit)}>
+          <div>
+            <label className="block text-sm font-medium mb-1 text-zinc-200">Full Name</label>
+            <input 
+              {...register("full_name")}
+              type="text" 
+              className={`w-full bg-black/50 border ${errors.full_name ? 'border-red-500' : 'border-white/10'} text-white rounded-lg px-4 py-3 focus:outline-none focus:border-emerald-500 transition-colors`}
+              placeholder="John Doe"
+            />
+            {errors.full_name && <p className="text-red-500 text-xs mt-1">{errors.full_name.message}</p>}
+          </div>
+
           <div>
             <label className="block text-sm font-medium mb-1 text-zinc-200">Phone Number</label>
             <input 

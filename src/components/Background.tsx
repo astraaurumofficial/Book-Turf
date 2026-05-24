@@ -25,9 +25,9 @@ export function Background() {
         </div>
       ) : (
         <div className="fixed top-0 left-0 min-w-full min-h-full -z-20 bg-zinc-950">
-          {/* Simple, neat abstract background for other pages */}
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-900/20 via-zinc-950 to-black"></div>
-          <div className="absolute inset-0 bg-[url('/noise.svg')] opacity-[0.03] mix-blend-overlay"></div>
+          {/* Subtle grid background for non-home pages */}
+          <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,#00000000_70%,#09090b_100%)] pointer-events-none"></div>
         </div>
       )}
     </>

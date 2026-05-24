@@ -106,3 +106,9 @@ export async function verifyOTP(email: string, token: string) {
   revalidatePath('/', 'layout')
   return { success: true, redirectUrl }
 }
+
+export async function logout() {
+  const supabase = await createClient()
+  await supabase.auth.signOut()
+  revalidatePath('/', 'layout')
+}

@@ -12,18 +12,21 @@ export async function updateProfile(formData: FormData) {
     return { error: 'Not authenticated' }
   }
 
+  const full_name = formData.get('full_name') as string
   const phone_number = formData.get('phone_number') as string
   const dob = formData.get('dob') as string
   const role = formData.get('role') as string
 
-  const { error } = await supabase
+  const { error, data } = await supabase
     .from('profiles')
-    .update({
+    .upsert({
+      id: user.id,
+      full_name,
       phone_number,
       dob,
       role
     })
-    .eq('id', user.id)
+    .select()
 
   if (error) {
     return { error: error.message || 'Could not update profile' }

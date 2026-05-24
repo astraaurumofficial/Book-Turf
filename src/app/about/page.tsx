@@ -1,9 +1,9 @@
 export default function AboutPage() {
   return (
     <div className="container mx-auto px-4 py-16 max-w-4xl">
-      <h1 className="text-4xl font-bold mb-6 text-emerald-400 drop-shadow-md">About TurfBook</h1>
+      <h1 className="text-4xl font-bold mb-6 text-emerald-400 drop-shadow-md">About BookYourTurf</h1>
       <p className="text-xl text-zinc-200 mb-8 leading-relaxed font-medium drop-shadow-md">
-        TurfBook is the premier sports venue booking platform in Coimbatore. We connect sports enthusiasts with the best turfs, courts, and fields in the city.
+        BookYourTurf is the premier sports venue booking platform in Coimbatore. We connect sports enthusiasts with the best turfs, courts, and fields in the city.
       </p>
       
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">

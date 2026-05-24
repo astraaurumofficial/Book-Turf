@@ -18,7 +18,7 @@ import { Background } from "@/components/Background";
 import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
-  title: "TurfBook | Premium Sports Venues",
+  title: "BookYourTurf | Premium Sports Venues",
   description: "Book football turfs, pickleball courts, and more.",
 };
 
